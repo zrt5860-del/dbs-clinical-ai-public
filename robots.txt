@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zrt5860-del.github.io/dbs-clinical-ai-public/sitemap.xml
